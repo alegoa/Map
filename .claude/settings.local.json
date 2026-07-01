@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__unreal-editor__execute_script",
+      "Bash(cat /dev/null; until [ -f \"C:/Users/antoi/AppData/Local/Temp/claude/C--Users-antoi-Documents-Unreal-Projects-ElectricDreamsEnv/2005ed7f-4e8b-4c09-a32a-38cb2ebc89d2/tasks/b5x2onk2c.output\" ] && grep -q waited \"C:/Users/antoi/AppData/Local/Temp/claude/C--Users-antoi-Documents-Unreal-Projects-ElectricDreamsEnv/2005ed7f-4e8b-4c09-a32a-38cb2ebc89d2/tasks/b5x2onk2c.output\"; do sleep 2; done; echo ok)"
+    ]
+  }
+}

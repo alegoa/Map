@@ -1,0 +1,40 @@
+# ============================================================
+#  Unreal Engine - generated folders
+# ============================================================
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+.idea/
+
+# ============================================================
+#  Generated project / IDE files
+# ============================================================
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# ============================================================
+#  Heavy sample content (too large for GitHub / Git LFS quota)
+# ============================================================
+/Plugins/
+
+# ============================================================
+#  Content: ignore EVERYTHING except my own level (L_BlockTest)
+# ============================================================
+/Content/*
+!/Content/BlockTest/
+
+# World Partition external data belonging to my level
+!/Content/__ExternalActors__/
+/Content/__ExternalActors__/*
+!/Content/__ExternalActors__/BlockTest/
+
+!/Content/__ExternalObjects__/
+/Content/__ExternalObjects__/*
+!/Content/__ExternalObjects__/BlockTest/
