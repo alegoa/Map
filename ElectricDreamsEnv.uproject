@@ -145,6 +145,10 @@
 		{
 			"Name": "RazorPlugin",
 			"Enabled": false
+		},
+		{
+			"Name": "GeometryScripting",
+			"Enabled": true
 		}
 	],
 	"TargetPlatforms": [
